@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10141e">
+  <title>EBOOK FACTORY · Estúdio editorial</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#" aria-label="EBOOK FACTORY início">
+        <span class="brand-mark">EF</span>
+        <span><strong>EBOOK</strong><small>FACTORY</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="navigation" aria-label="Navegação principal">
+        <button class="nav-item active" data-view="dashboard"><span>◫</span> Visão geral</button>
+        <button class="nav-item" data-view="library"><span>▤</span> Biblioteca</button>
+        <button class="nav-item" data-view="editorial"><span>▧</span> Estúdio editorial</button>
+        <button class="nav-item" data-view="queue"><span>◷</span> Fila de produção</button>
+        <button class="nav-item" data-view="catalog"><span>▣</span> Catálogo</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <span class="local-dot"></span>
+        <span><strong>Ambiente local</strong><small>Dados neste computador</small></span>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div><span class="eyebrow">ESTÚDIO DE PUBLICAÇÃO</span><h1 id="page-title">Visão geral</h1></div>
+        <div class="topbar-actions"><span class="status-chip"><i></i> Somente localhost</span><button class="icon-button" id="refresh-button" title="Atualizar">↻</button></div>
+      </header>
+
+      <div id="notice" class="notice" role="status" hidden></div>
+
+      <section class="view active" id="view-dashboard">
+        <div class="welcome-card">
+          <div><span class="eyebrow">SEU FLUXO EDITORIAL</span><h2>Conhecimento em movimento.</h2><p>Organize fontes, estruture ideias e transforme seus projetos em ebooks revisáveis.</p></div>
+          <button class="button button-primary" data-go="library">＋ Importar documentos</button>
+          <div class="welcome-orbit orbit-one"></div><div class="welcome-orbit orbit-two"></div>
+        </div>
+        <div class="stat-grid">
+          <article class="stat-card"><span>Documentos na biblioteca</span><strong id="stat-sources">—</strong><small>fontes inventariadas</small></article>
+          <article class="stat-card"><span>Assuntos mapeados</span><strong id="stat-topics">—</strong><small>classificação local</small></article>
+          <article class="stat-card"><span>Projetos editoriais</span><strong id="stat-projects">—</strong><small>em desenvolvimento</small></article>
+          <article class="stat-card"><span>Ebooks no catálogo</span><strong id="stat-products">—</strong><small>PDFs gerados</small></article>
+        </div>
+        <div class="content-grid">
+          <article class="panel"><div class="panel-heading"><div><span class="eyebrow">ATIVIDADE</span><h3>Fila de produção</h3></div><button class="text-button" data-go="queue">Ver fila →</button></div><div id="dashboard-jobs" class="empty-state">Nenhuma tarefa por enquanto.</div></article>
+          <article class="panel opportunity-panel"><div class="panel-heading"><div><span class="eyebrow">INTELIGÊNCIA LOCAL</span><h3>Mapa de oportunidades</h3></div></div><p>Classifique a biblioteca para revelar temas recorrentes e possíveis lacunas editoriais.</p><button class="button button-secondary" id="analyze-button">Analisar assuntos</button><div id="dashboard-opportunities"></div></article>
+        </div>
+      </section>
+
+      <section class="view" id="view-library">
+        <div class="section-intro"><div><span class="eyebrow">SOURCE MANAGER</span><h2>Biblioteca de documentos</h2><p>Inventário somente leitura. Os originais nunca são alterados ou removidos.</p></div></div>
+        <article class="panel import-panel">
+          <div class="panel-heading"><div><h3>Adicionar uma pasta</h3><p>PDF, DOCX, PPTX, XLSX e TXT · subpastas incluídas</p></div><span class="pill">SHA-256 · sem upload externo</span></div>
+          <div class="import-controls"><button class="button button-primary" id="pick-folder">⌕ Escolher pasta</button><input id="folder-path" type="text" placeholder="Ou cole aqui o caminho local da pasta"><button class="button button-secondary" id="import-folder">Iniciar importação</button></div>
+          <label class="check-line"><input id="reprocess" type="checkbox"> Reprocessar arquivos já inventariados</label>
+          <div id="import-progress" class="progress-wrap" hidden><div class="progress-label"><span id="progress-message">Preparando…</span><span id="progress-percent">0%</span></div><div class="progress-track"><div id="progress-bar"></div></div></div>
+        </article>
+        <article class="panel">
+          <div class="panel-heading"><div><span class="eyebrow">ACERVO LOCAL</span><h3>Documentos importados</h3></div><input id="source-search" class="search-input" placeholder="Buscar documento…"></div>
+          <div class="table-wrap"><table><thead><tr><th>Nome</th><th>Formato</th><th>Tamanho</th><th>Extração</th><th>SHA-256</th><th>Duplicidade</th></tr></thead><tbody id="sources-table"><tr><td colspan="6" class="empty-state">Nenhum documento importado.</td></tr></tbody></table></div>
+        </article>
+        <article class="panel"><div class="panel-heading"><div><span class="eyebrow">CLASSIFICAÇÃO</span><h3>Assuntos detectados</h3></div></div><div id="topics-list" class="topic-grid"><span class="muted">Execute uma análise para organizar os temas.</span></div></article>
+      </section>
+
+      <section class="view" id="view-editorial">
+        <div class="section-intro"><div><span class="eyebrow">EDITORIAL ENGINE</span><h2>Estúdio editorial</h2><p>Planeje o ebook, escreva ou gere capítulos com um provedor configurado e revise capítulo a capítulo.</p></div></div>
+        <div class="content-grid editorial-grid">
+          <article class="panel">
+            <div class="panel-heading"><div><span class="eyebrow">NOVO PROJETO</span><h3>Briefing editorial</h3></div></div>
+            <form id="project-form" class="form-grid">
+              <label class="span-two">Nome do ebook<input name="title" required maxlength="240" placeholder="Ex.: Fundamentos de dados"></label>
+              <label>Público-alvo<input name="audience" required maxlength="240" placeholder="Ex.: iniciantes"></label>
+              <label>Nível<select name="difficulty"><option value="beginner">Iniciante</option><option value="intermediate">Intermediário</option><option value="advanced">Avançado</option></select></label>
+              <label class="span-two">Tema principal<input name="main_topic" required maxlength="240" placeholder="Tema do projeto"></label>
+              <label class="span-two">Objetivo de aprendizagem<textarea name="learning_objective" required rows="3" placeholder="O que o leitor deverá conseguir fazer?"></textarea></label>
+              <div class="span-two source-picker"><span class="field-title">Fontes para rastreabilidade (opcional)</span><div id="project-source-options" class="source-options">Importe documentos para selecioná-los aqui.</div><small>Fontes selecionadas começam com direitos “desconhecidos”; uso comercial exige revisão humana.</small></div>
+              <button class="button button-primary span-two" type="submit">Criar plano editorial</button>
+            </form>
+          </article>
+          <article class="panel project-list-panel"><div class="panel-heading"><div><span class="eyebrow">SEUS PROJETOS</span><h3>Projetos editoriais</h3></div></div><div id="projects-list" class="project-list empty-state">Nenhum projeto criado.</div></article>
+        </div>
+        <div id="project-detail" class="panel project-detail" hidden></div>
+      </section>
+
+      <section class="view" id="view-queue">
+        <div class="section-intro"><div><span class="eyebrow">PRODUCTION JOBS</span><h2>Fila de produção</h2><p>Acompanhe progresso, duração e falhas das tarefas locais.</p></div><button class="button button-secondary" id="jobs-refresh">Atualizar fila</button></div>
+        <article class="panel"><div id="jobs-list" class="job-list empty-state">Nenhuma tarefa por enquanto.</div></article>
+      </section>
+
+      <section class="view" id="view-catalog">
+        <div class="section-intro"><div><span class="eyebrow">BOOK GENERATOR</span><h2>Catálogo de ebooks</h2><p>PDFs locais com status de revisão e autorização comercial explícitos.</p></div></div>
+        <article class="panel"><div id="products-list" class="product-grid empty-state">Nenhum produto gerado.</div></article>
+      </section>
+      <footer class="footer">EBOOK FACTORY <span>·</span> Conteúdo e documentos permanecem neste computador.</footer>
+    </main>
+  </div>
+  <script src="/static/app.js" defer></script>
+</body>
+</html>
