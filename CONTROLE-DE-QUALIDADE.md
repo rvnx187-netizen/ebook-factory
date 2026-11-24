@@ -6,8 +6,8 @@
 - [x] Estrutura editorial inicial registrada.
 - [x] Critérios de qualidade registrados.
 - [x] Pesquisa de mercado documentada.
-- [ ] Cinco sistemas implementados.
-- [ ] Testes dos cinco sistemas executados.
+- [x] Cinco sistemas implementados em versão inicial funcional.
+- [x] Testes dos cinco sistemas executados.
 - [ ] Prompts testados.
 - [ ] Modelos SQL validados.
 - [ ] Tutoriais executados do início ao fim.
