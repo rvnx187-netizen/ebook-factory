@@ -20,9 +20,9 @@ Este repositório é o núcleo técnico do produto. O código existente do EBOOK
 
 ### FASE 2 — Pesquisa e validação de mercado
 
-- [ ] Pesquisar produtos concorrentes com fontes verificáveis.
-- [ ] Separar fatos, interpretações e hipóteses.
-- [ ] Documentar posicionamento e lacunas.
+- [x] Pesquisar produtos concorrentes com fontes verificáveis.
+- [x] Separar fatos, interpretações e hipóteses.
+- [x] Documentar posicionamento e lacunas.
 
 ### FASE 3 — Primeiro sistema
 

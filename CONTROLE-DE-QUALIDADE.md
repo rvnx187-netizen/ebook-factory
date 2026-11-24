@@ -5,7 +5,7 @@
 - [x] Repositório identificado e histórico preservado.
 - [x] Estrutura editorial inicial registrada.
 - [x] Critérios de qualidade registrados.
-- [ ] Pesquisa de mercado documentada.
+- [x] Pesquisa de mercado documentada.
 - [ ] Cinco sistemas implementados.
 - [ ] Testes dos cinco sistemas executados.
 - [ ] Prompts testados.
