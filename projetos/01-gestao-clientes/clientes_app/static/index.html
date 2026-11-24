@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gestão de clientes</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">Projeto 01</p>
+      <h1>Gestão de clientes</h1>
+      <p>Cadastre e encontre os contatos do seu negócio.</p>
+    </header>
+    <section class="card">
+      <h2 id="form-title">Novo cliente</h2>
+      <form id="client-form">
+        <input type="hidden" id="client-id">
+        <label>Nome <input id="name" required minlength="2" maxlength="120"></label>
+        <label>E-mail <input id="email" type="email" required maxlength="254"></label>
+        <label>Telefone <input id="phone" maxlength="40"></label>
+        <label>Observações <textarea id="notes" maxlength="1000"></textarea></label>
+        <div class="actions"><button type="submit">Salvar cliente</button><button type="button" id="cancel" class="secondary">Cancelar</button></div>
+        <p id="message" role="status"></p>
+      </form>
+    </section>
+    <section class="card">
+      <div class="list-header"><h2>Clientes</h2><input id="search" placeholder="Pesquisar..."></div>
+      <div id="clients" class="clients"></div>
+    </section>
+  </main>
+  <script src="/static/app.js"></script>
+</body>
+</html>

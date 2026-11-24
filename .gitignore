@@ -32,6 +32,9 @@ private/
 !README.md
 !requirements.txt
 !app/static/*.txt
+!projetos/**/schema.sql
+!projetos/**/seed.sql
+!materiais/**/*.sql
 .idea/
 .vscode/
 Thumbs.db
