@@ -1,6 +1,9 @@
 from pathlib import Path
+import sys
 
 from fastapi.testclient import TestClient
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 
 def test_crud_client(tmp_path: Path, monkeypatch):

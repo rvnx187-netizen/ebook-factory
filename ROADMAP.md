@@ -32,7 +32,7 @@ Este repositório é o núcleo técnico do produto. O código existente do EBOOK
 
 ### FASE 4 — Sistemas restantes
 
-- [ ] Implementar controle de estoque.
+- [x] Implementar controle de estoque.
 - [ ] Implementar agendamentos.
 - [ ] Implementar controle financeiro.
 - [ ] Implementar gestão integrada com reutilização explícita.
