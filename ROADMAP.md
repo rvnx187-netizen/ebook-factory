@@ -26,9 +26,9 @@ Este repositório é o núcleo técnico do produto. O código existente do EBOOK
 
 ### FASE 3 — Primeiro sistema
 
-- [ ] Definir requisitos do sistema de gestão de clientes.
-- [ ] Implementar frontend, API, persistência, validações e tratamento de erros.
-- [ ] Criar testes e documentação reproduzível.
+- [x] Definir requisitos do sistema de gestão de clientes.
+- [x] Implementar frontend, API, persistência, validações e tratamento de erros.
+- [x] Criar testes e documentação reproduzível.
 
 ### FASE 4 — Sistemas restantes
 
@@ -39,8 +39,8 @@ Este repositório é o núcleo técnico do produto. O código existente do EBOOK
 
 ### FASE 5 — Materiais complementares
 
-- [ ] Criar biblioteca de prompts testados.
-- [ ] Criar modelos SQL e diagramas.
+- [x] Criar biblioteca de prompts.
+- [x] Criar modelos SQL e diagramas.
 - [ ] Criar dados de demonstração sem informações pessoais reais.
 
 ### FASE 6 — E-book
